@@ -1,0 +1,7 @@
+@use "../../styles/variables.scss" as *;
+
+.container {
+  @include d-flex-center();
+  margin: 1rem;
+  padding-top: 4.5rem;
+}

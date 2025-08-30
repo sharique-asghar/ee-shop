@@ -1,8 +1,9 @@
- ## :warning: Please read these instructions carefully and entirely first
-* Clone this repository to your local machine.
-* Use your IDE of choice to complete the assignment.
-* When you have completed the assignment, you need to  push your code to this repository and [mark the assignment as completed by clicking here](https://app.snapcode.review/submission_links/54dcace7-c44f-4eaa-a68d-003b55e347c4).
-* Once you mark it as completed, your access to this repository will be revoked. Please make sure that you have completed the assignment and pushed all code from your local machine to this repository before you click the link.
+## :warning: Please read these instructions carefully and entirely first
+
+- Clone this repository to your local machine.
+- Use your IDE of choice to complete the assignment.
+- When you have completed the assignment, you need to push your code to this repository and [mark the assignment as completed by clicking here](https://app.snapcode.review/submission_links/54dcace7-c44f-4eaa-a68d-003b55e347c4).
+- Once you mark it as completed, your access to this repository will be revoked. Please make sure that you have completed the assignment and pushed all code from your local machine to this repository before you click the link.
 
 # About the task
 
@@ -18,11 +19,11 @@ Your solution should have good automated tests.
 
 ### 2. Simplicity
 
-We value simplicity as an architectural virtue and a development practice. Solutions should reflect the difficulty of the assigned task, and should not be unnecessarily complex. 
+We value simplicity as an architectural virtue and a development practice. Solutions should reflect the difficulty of the assigned task, and should not be unnecessarily complex.
 
 ### 3. Approach
 
-We are open to any framework of choice.  Please approach this as you would any other work task.
+We are open to any framework of choice. Please approach this as you would any other work task.
 
 ### 4. Self-explanatory code
 
@@ -39,13 +40,15 @@ Create a Product Listing Page (PLP) page which will be responsible for:
 1. Rendering of a list of products from the api. https://equalexperts.github.io/frontend-take-home-test-data/products.json
 
 2. Each product tile should show the product information from the api:
+
 - Product Image
 - Title
 - Price
 - Description
 
 3. Add to Cart Button
-- Users should be able to click on the Add to Cart button multiple times. 
+
+- Users should be able to click on the Add to Cart button multiple times.
 - As the customer adds the item, it should update and show on the cart.
 - Each item in the Cart should show the quantity of that particular item.
 - The cart should show the price of each item multiplied by the quantity.
@@ -65,3 +68,46 @@ While we encourage the use of AI tools as part of the learning process but to en
 Please note, during the technical interview, which will build upon this exercise, we'll focus on your coding abilities and problem-solving skills without the use of AI tools. This will allow us to see your direct approach and thought process.
 
 Good luck…
+
+# Development
+
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+
+## Getting Started
+
+First, install dependencies: `npm install` and create .env.local from .env.local.example: `cp .env.local.example .env.local` and similarly create .env.production from .env.local
+
+Second, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+To run test cases: `npm run test`
+
+Also there's deploy.yml file which will help in deploying production code CI/CD
+
+This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
