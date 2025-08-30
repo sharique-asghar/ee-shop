@@ -1,6 +1,7 @@
 import { useCallback } from "react";
 import styles from "./ProductTile.module.scss";
 import { formatPrice } from "../../helpers/utils";
+import Button from "../Button/Button";
 
 const ProductTile = ({ product, addToCart }) => {
   const formattedPrice = useCallback(
@@ -29,14 +30,14 @@ const ProductTile = ({ product, addToCart }) => {
         {product.description}
       </p>
 
-      <button
+      <Button
         className={styles.addToCart}
         onClick={() => addToCart(product.id)}
-        aria-label={`Add ${product.title} to cart`}
-        data-testid={`product-${product.id}.addToCartButton`}
+        ariaLabel={`Add ${product.title} to cart`}
+        dataTestId={`product-${product.id}.addToCartButton`}
       >
         Add to Cart
-      </button>
+      </Button>
     </div>
   );
 };

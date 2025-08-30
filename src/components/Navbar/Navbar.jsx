@@ -1,5 +1,6 @@
 import Image from "next/image";
 import styles from "./Navbar.module.scss";
+import Button from "../Button/Button";
 
 const Navbar = ({ totalQuantity, onCartToggle }) => {
   return (
@@ -11,11 +12,11 @@ const Navbar = ({ totalQuantity, onCartToggle }) => {
             alt="EE logo"
           />
         </div>
-        <button
-          aria-label="Toggle cart"
+        <Button
+          ariaLabel="Toggle cart"
           className={styles.cartButton}
           onClick={onCartToggle}
-          data-testid="cart-button"
+          dataTestId="cart-button"
         >
           <Image
             src="/cart.svg"
@@ -29,7 +30,7 @@ const Navbar = ({ totalQuantity, onCartToggle }) => {
               {totalQuantity}
             </span>
           )}
-        </button>
+        </Button>
       </div>
     </nav>
   );

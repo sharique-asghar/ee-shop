@@ -2,6 +2,7 @@ import { useCallback } from "react";
 import { formatPrice } from "../../helpers/utils";
 import styles from "./CartDrawer.module.scss";
 import Image from "next/image";
+import Button from "../Button/Button";
 
 const CartDrawer = ({
   products,
@@ -45,13 +46,14 @@ const CartDrawer = ({
       >
         <header className={styles.header}>
           <h2 id="cart-title">Your Cart</h2>
-          <button
+          <Button
             onClick={onClose}
-            aria-label="Close Cart"
+            ariaLabel="Close Cart"
             className={styles.closeButton}
+            dataTestId="close-button"
           >
             <Image src="/cross.svg" width={30} height={30} alt="cross icon" />
-          </button>
+          </Button>
         </header>
 
         {itemsInCart.length === 0 ? (
@@ -67,23 +69,23 @@ const CartDrawer = ({
                   {title}
                 </span>
                 <div className={styles.quantityControls}>
-                  <button
+                  <Button
                     onClick={() => removeFromCart(id)}
-                    aria-label={`Remove one ${title}`}
+                    ariaLabel={`Remove one ${title}`}
                     className={styles.controlButton}
                   >
                     −
-                  </button>
+                  </Button>
                   <span className={styles.quantity}>
                     <strong>{quantity}</strong>
                   </span>
-                  <button
+                  <Button
                     onClick={() => addToCart(id)}
-                    aria-label={`Add one ${title}`}
+                    ariaLabel={`Add one ${title}`}
                     className={styles.controlButton}
                   >
                     +
-                  </button>
+                  </Button>
                 </div>
                 <span
                   className={styles.itemTotalPrice}
@@ -101,9 +103,13 @@ const CartDrawer = ({
             <span className={styles.cartTotalPrice}>
               <strong>{`Total: ${formattedTotalPrice}`}</strong>
             </span>
-            <button className={styles.clearButton} onClick={clearCart}>
+            <Button
+              className={styles.clearButton}
+              onClick={clearCart}
+              dataTestId="clear-cart"
+            >
               Clear Cart
-            </button>
+            </Button>
           </footer>
         )}
       </aside>
